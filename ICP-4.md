@@ -29,7 +29,7 @@ Code :
 
 
 Output:
-https://github.com/PrakashRavella/Python_DeepLearning/blob/master/ICP%204/Documents/SVM%20Method.Output%20JPG.JPG
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/ICP%204/Documents/SVM%20Method.Output%20JPG.JPG)
 
 **Program 3 : **
 use the SVM with RBF kernel on the same dataset. How the result changed ?
