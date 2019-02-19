@@ -12,8 +12,6 @@ NAME : Jaya Prakash Ravella
 CLASS ID : 28
 ***
 
-CLASS ID : 28
-
 **APPROACH : **
 
 In The Machine Leaning Algorithm 
@@ -61,9 +59,12 @@ Code :
 
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/ICP%204/Documents/SVM%20RBF%20Kernel%20Output.JPG)
 
-In This my Result is not changed for the data set 
+In This my Result is not changed for the data set with two different approaches 
 
 
+**Conclusion :**
+
+In this we have learned about the classification regression and different algorithms  to solve deep learning problems .
 
 
 
