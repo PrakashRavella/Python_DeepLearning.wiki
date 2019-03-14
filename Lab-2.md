@@ -14,6 +14,41 @@ The Dataset we used in completing the Lab Assignment was:
 1.
 
 
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/code%201-1.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/code%201-2.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/code%201-4.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/code%202.1.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/code%202-2.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/output2-1.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/output%202-2.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/output%202-3.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/output%202-4.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/code%204-1.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/code%204-2.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/output%204-1.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/output%204-2.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/output%204-3.PNG)
+
+
+
+
+
+
+
+
 
 
 
