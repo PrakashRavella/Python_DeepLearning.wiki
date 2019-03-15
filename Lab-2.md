@@ -13,6 +13,7 @@ The Dataset we used in completing the Lab Assignment was:
 
 1.
 
+we have loaded the data into variable and applying the basic 
 
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/code%201-1.PNG)
 
