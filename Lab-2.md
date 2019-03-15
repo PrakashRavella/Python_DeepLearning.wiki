@@ -19,17 +19,29 @@ we have loaded the data into variable and applying the basic
 
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/code%201-2.PNG)
 
+Applying the Naive Bayes and KNN and Svm Classifications on the data 
+
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/code%201-4.PNG)
+
+
+
+We have taken the data and we have removed the null columns 
+
 
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/code%202.1.PNG)
 
+By the K means Clustering we apllied on the data 
+
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/code%202-2.PNG)
+
+silhouette score for the clusters 
 
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/output2-1.PNG)
 
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/output%202-2.PNG)
 
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/output%202-3.PNG)
+
 
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/output%202-4.PNG)
 
@@ -43,6 +55,10 @@ we have loaded the data into variable and applying the basic
 
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%202/Documents/output%204-3.PNG)
 
+
+
+
+Conclusion : We have Learned more about cleaning the data  machine Learning algorithms and NLTK Toolkit
 
 
 
