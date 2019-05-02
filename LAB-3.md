@@ -15,7 +15,9 @@ We have used the Heart.csv data set
 
 we have created model on heart dataset
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%203/Documents/2-2.JPG)
+
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%203/Documents/2-3.JPG)
+
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%203/Documents/2-4.JPG)
 
 
