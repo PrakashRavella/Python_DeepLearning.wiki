@@ -2,7 +2,7 @@ Lab ID-5
 
 1.Rajeshwari Cholleti, Class Id-8
 
-2.Anusha Palla, Class Id-7
+2.Anusha Palla, Class Id-24
 
 3.Jaya Prakash Ravella , Class Id-28
 
