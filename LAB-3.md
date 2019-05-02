@@ -9,6 +9,12 @@ Lab ID-5
 1.1. Build a Sequential model using keras to implement Linear Regressionwith any data set of your choice except the datasets being discussed in the class or used before
 We have used the Heart.csv data set 
 
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%203/Documents/1-1.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%203/Documents/1-2.PNG)
+
+![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%203/Documents/1-3.PNG)
+
 2.Implemeting Logistic Regressionon on Heart Disease UCI Dataset
 
 ![](https://github.com/PrakashRavella/Python_DeepLearning/blob/master/Lab%203/Documents/2-1.JPG)
